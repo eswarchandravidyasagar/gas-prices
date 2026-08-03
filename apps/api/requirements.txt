@@ -1,0 +1,13 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+sqlalchemy[asyncio]==2.0.40
+asyncpg==0.30.0
+geoalchemy2==0.17.1
+alembic==1.15.2
+httpx==0.28.1
+pydantic==2.11.3
+pydantic-settings==2.8.1
+python-dotenv==1.1.0
+greenlet==3.1.1
+osmium==4.3.1
+psycopg[binary]==3.2.13
